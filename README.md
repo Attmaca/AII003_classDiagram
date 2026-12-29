@@ -46,8 +46,11 @@ classDiagram
 
 `gui.py` is a simple tkinter GUI for adding students, editing email/GPA, and enrolling or dropping courses.
 
+`api.py` is a basic HTTP API (`GET`, `POST`, `PUT`, `DELETE`) on `/students` and `/students/<id>` running on port `8000`.
+
 To run:
 ```bash
 python3 main.py
 python3 gui.py
+python3 api.py
 ```
