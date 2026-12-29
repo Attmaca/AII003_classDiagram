@@ -44,7 +44,10 @@ classDiagram
 
 `Student` extends `Person` and keeps a list of `Course` objects. Protected fields use `_`, private fields use `__` with getters and setters.
 
+`gui.py` is a simple tkinter GUI for adding students, editing email/GPA, and enrolling or dropping courses.
+
 To run:
 ```bash
 python3 main.py
+python3 gui.py
 ```
